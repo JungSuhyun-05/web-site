@@ -3,10 +3,10 @@
 Python 3.12 이상이 필요합니다. 별도의 패키지 설치 없이 프로젝트 폴더에서 실행하세요.
 
 bash
-python3 -m http.server 8000
+python3 -m http.server 8001
 
 
-브라우저에서 http://localhost:8000 에 접속합니다.
+브라우저에서 http://localhost:8001 에 접속합니다.
 
 프로젝트 소개
 
